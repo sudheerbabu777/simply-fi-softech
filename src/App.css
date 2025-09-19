@@ -1,0 +1,12 @@
+.App {
+  text-align: center;
+}
+
+ul{
+  display: flex;
+  padding: 12px;
+  flex-wrap: wrap;
+}
+h1{
+  text-align: center;
+}
